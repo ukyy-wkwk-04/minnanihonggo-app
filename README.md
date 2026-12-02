@@ -1,0 +1,1 @@
+# minnanihonggo-app
